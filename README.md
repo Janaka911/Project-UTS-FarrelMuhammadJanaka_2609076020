@@ -124,30 +124,7 @@ java KalkulatorNilai test   # uji cepat rumus dan grade
 
 ## Flowchart
 
-```mermaid
-flowchart TD
-    A([Mulai]) --> B{Argumen<br/>"test"?}
-    B -- Ya --> T[Jalankan uji rumus & grade]
-    T --> Z([Selesai])
-    B -- Tidak --> C[/Input nama mahasiswa/]
-    C --> D[/Input nilai Tugas/]
-    D --> V1{Angka<br/>0-100?}
-    V1 -- Tidak --> E1[Tampilkan pesan error] --> D
-    V1 -- Ya --> F[/Input nilai UTS/]
-    F --> V2{Angka<br/>0-100?}
-    V2 -- Tidak --> E2[Tampilkan pesan error] --> F
-    V2 -- Ya --> G[/Input nilai UAS/]
-    G --> V3{Angka<br/>0-100?}
-    V3 -- Tidak --> E3[Tampilkan pesan error] --> G
-    V3 -- Ya --> H["Hitung nilai akhir<br/>tugas×0.3 + uts×0.3 + uas×0.4"]
-    H --> I[Tentukan grade A/B/C/D/E]
-    I --> J{Nilai akhir<br/>≥ 55?}
-    J -- Ya --> K[Status = LULUS]
-    J -- Tidak --> L[Status = TIDAK LULUS]
-    K --> M[/Tampilkan nama, nilai akhir, grade, status/]
-    L --> M
-    M --> Z
-```
+<img width="536" height="802" alt="Screenshot From 2026-12-01 23-11-47" src="https://github.com/user-attachments/assets/429a0c9a-e45f-4733-8454-59a4e4707821" />
 
 ---
 
