@@ -124,7 +124,7 @@ java KalkulatorNilai test   # uji cepat rumus dan grade
 
 ## Flowchart
 
-<img width="536" height="802" alt="Screenshot From 2026-12-01 23-11-47" src="https://github.com/user-attachments/assets/429a0c9a-e45f-4733-8454-59a4e4707821" />
+<img width="471" height="809" alt="Screenshot From 2026-12-01 23-15-33" src="https://github.com/user-attachments/assets/d0d72f84-3861-4be9-ab91-1eee4fe5b932" />
 
 ---
 
